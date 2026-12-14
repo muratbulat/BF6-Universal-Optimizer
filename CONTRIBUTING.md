@@ -13,3 +13,7 @@ Changes must keep these rules:
 - Never present estimates as measurements, and show unavailable data as unavailable.
 - Add every user-facing string to both `tr.json` and `en.json`.
 - Keep the application a self-contained single file with no runtime installs.
+
+## Branches
+
+This repository has two branches: `dev` for development and `main` for stable code and releases. Make changes on `dev` and open pull requests from a fork against `dev`, not `main`.
